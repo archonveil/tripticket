@@ -15,6 +15,8 @@ export default function Home() {
   );
 }
 
+const rustoreURl = "https://www.rustore.ru/catalog/app/com.example.trip_ticket_app";
+
 const nav = [
   { title: "О нас", href: "#about" },
   { title: "О сервисе", href: "#services" },
@@ -56,12 +58,30 @@ const Main = () => {
       <p className="text-[#FDFDFDCC] text-[20px] mt-[16px] font-medium">
         Инструмент для оформления электронного путевого листа
       </p>
-      <Link href={""} className="btn mt-[32px]">
-        Получить лист сейчас
-      </Link>
+     <RustoreLink/>
     </main>
   );
 };
+
+const RustoreLink =  () => (
+      <Link
+        href={rustoreURl}
+        className="btn mt-[32px] flex gap-5 !py-[13.5px] !rounded-[15px]"
+      >
+        <Image
+          className="rounded-[16px]"
+          src={"/svg/rustore.svg"}
+          width={48}
+          height={48}
+          alt=""
+        />
+        <div>
+          <span>Скачайте из</span>
+          <h3 className="text-[24px] mt-2 text-start font-medium">RuStore</h3>
+        </div>
+      </Link>
+)
+
 
 const advantages = [
   {
@@ -288,13 +308,13 @@ const Footer = () => (
 
           <Link
             className="flex gap-[9px] items-center border border-[#A6A6A6] rounded-[20px] p-[11.5px_11.11px_9.5px_26.5px]"
-            href={""}
+            href={rustoreURl}
           >
-            <Image src={"/svg/tc.svg"} width={40} height={40} alt="" />
+            <Image src={"/svg/rustore.svg"} width={40} height={40} alt="" />
             <p className="text-[12px] text-(--black) leading-[100%] font-medium">
               Переходи в <br />
               <span className="uppercase text-[15px] font-semibold mt-[2px]">
-                Telegram
+                RuStore
               </span>
             </p>
           </Link>

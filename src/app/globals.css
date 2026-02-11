@@ -41,6 +41,10 @@ body {
   color: var(--yellow);
 }
 
+.btn:hover  img {
+  box-shadow: 0 0 10px 5px rgba(252, 237, 0, 0.7);
+}
+
 .btn.outlined {
   background: transparent;
   color: var(--yellow);
